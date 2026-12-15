@@ -1,0 +1,15 @@
+{
+  "KNN": {
+    "model__metric": "euclidean",
+    "model__n_neighbors": 43,
+    "model__weights": "distance"
+  },
+  "Naive Bayes": {
+    "model__var_smoothing": 0.43542987812449
+  },
+  "SVM": {
+    "model__estimator__C": 51.41096648805744,
+    "model__estimator__gamma": 0.0009962513222055108,
+    "model__estimator__kernel": "rbf"
+  }
+}
